@@ -4,12 +4,12 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0F2A4A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shadab-imam-22bb10b3/)
-[![Email](https://img.shields.io/badge/Email-shadab300327%40gmail.com-0F2A4A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shadab300327@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-shadab1904-0F2A4A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shadab1904)
-![Location](https://img.shields.io/badge/Dublin-Ireland-0F2A4A?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Stamp 4](https://img.shields.io/badge/Irish_Stamp_4-No_Visa_Sponsorship_Required-0F2A4A?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Open](https://img.shields.io/badge/Open_to-DevOps_%7C_DevSecOps_%7C_Cloud_Architecture-0F2A4A?style=for-the-badge)
+<a href="https://www.linkedin.com/in/shadab-imam-22bb10b3/"><img src="assets/badges/linkedin-1.svg" alt="LinkedIn" height="28" /></a>
+<a href="mailto:shadab300327@gmail.com"><img src="assets/badges/email-2.svg" alt="Email" height="28" /></a>
+<a href="https://github.com/shadab1904"><img src="assets/badges/github-3.svg" alt="GitHub" height="28" /></a>
+<img src="assets/badges/location-4.svg" alt="Location" height="28" />
+<img src="assets/badges/stamp-4-5.svg" alt="Stamp 4" height="28" />
+<img src="assets/badges/open-6.svg" alt="Open" height="28" />
 
 <br/>
 
@@ -56,58 +56,31 @@ SAST, DAST, IaC and secrets scanning in the pipeline, plus Azure Policy, Defende
 
 **🔄 CI/CD & Version Control**
 
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
+<img src="assets/stack/row-01.svg" alt="Azure DevOps, GitHub Actions, Git, GitHub, Bitbucket" />
 
 **🏗️ Infrastructure as Code & Containers**
 
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes_AKS-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+<img src="assets/stack/row-02.svg" alt="Terraform, Kubernetes, Helm, Docker" />
 
 **☁️ Cloud Platform**
 
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Landing Zone](https://img.shields.io/badge/Landing_Zone_Hub--Spoke-0EA5E9?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Azure Policy](https://img.shields.io/badge/Azure_Policy-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_exposure-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
-![GCP](https://img.shields.io/badge/GCP_exposure-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+<img src="assets/stack/row-03.svg" alt="Azure, Landing Zone, Azure Policy, AWS, GCP" />
 
 **🐍 Scripting & Automation**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Azure CLI](https://img.shields.io/badge/Azure_CLI-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+<img src="assets/stack/row-04.svg" alt="Python, Bash, PowerShell, Azure CLI" />
 
 **📊 Monitoring & Operations**
 
-![Azure Monitor](https://img.shields.io/badge/Azure_Monitor-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Log Analytics](https://img.shields.io/badge/Log_Analytics-0EA5E9?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+<img src="assets/stack/row-05.svg" alt="Azure Monitor, Log Analytics, Splunk, Jira" />
 
 **🤖 AI (Exploring)**
 
-![RAG](https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI_Agents-7C3AED?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-16A34A?style=for-the-badge)
+<img src="assets/stack/row-06.svg" alt="RAG, AI Agents, LLMs" />
 
 **🔐 DevSecOps & Security**
 
-![SAST](https://img.shields.io/badge/SAST-E11D74?style=for-the-badge)
-![DAST](https://img.shields.io/badge/DAST-DB2777?style=for-the-badge)
-![tfsec](https://img.shields.io/badge/tfsec-7C3AED?style=for-the-badge)
-![Checkov](https://img.shields.io/badge/Checkov-0EA5A4?style=for-the-badge)
-![TFLint](https://img.shields.io/badge/TFLint-16A34A?style=for-the-badge)
-![TruffleHog](https://img.shields.io/badge/TruffleHog-F59E0B?style=for-the-badge)
-![Defender](https://img.shields.io/badge/Defender_for_Cloud-0F6CBD?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Entra ID](https://img.shields.io/badge/Entra_ID-0A66C2?style=for-the-badge&logo=microsoft&logoColor=white)
-![Key Vault](https://img.shields.io/badge/Key_Vault-1E3A8A?style=for-the-badge&logo=microsoftazure&logoColor=white)
+<img src="assets/stack/row-07.svg" alt="SAST, DAST, tfsec, Checkov, TFLint, TruffleHog, Defender, Entra ID, Key Vault" />
 
 </div>
 
@@ -218,27 +191,9 @@ I'm building AI into my engineering workflow in a practical, safe way:
 
 ## 🔄 My CI/CD Delivery Flow
 
-```mermaid
-flowchart TB
-  subgraph R1[" 🔨 Build and Validate "]
-    direction LR
-    A([💻 Commit / PR<br/>+ Peer Review]):::dev --> B[🧪 Build · Terraform validate<br/>+ TFLint]:::ci --> C[🛡️ Security scan<br/>tfsec · Checkov · SAST]:::sec --> D[🔑 Secrets scan<br/>TruffleHog]:::sec
-  end
-  subgraph R2[" 🚀 Release and Operate "]
-    direction LR
-    E[📋 Terraform plan]:::ci --> F{✅ Approval gate}:::gate --> G[☁️ Deploy to Azure<br/>dev · test · stage · prod]:::cloud --> H[📊 Monitor<br/>Azure Monitor · Log Analytics]:::ops
-  end
-  D --> E
-  style R1 fill:#0B1426,stroke:#1F4E79,color:#BAE6FD
-  style R2 fill:#0B1426,stroke:#1F4E79,color:#BAE6FD
-
-  classDef dev fill:#12294D,stroke:#38BDF8,color:#fff
-  classDef ci fill:#12294D,stroke:#38BDF8,color:#fff
-  classDef sec fill:#0B3B66,stroke:#7DD3FC,color:#fff
-  classDef gate fill:#0B3B66,stroke:#7DD3FC,color:#fff
-  classDef cloud fill:#12294D,stroke:#38BDF8,color:#fff
-  classDef ops fill:#12294D,stroke:#4ADE80,color:#fff
-```
+<div align="center">
+<img src="assets/flow.svg" alt="CI/CD delivery flow: commit, build and validate, security scan, secrets scan, terraform plan, approval, deploy to Azure, monitor" width="100%" />
+</div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -251,9 +206,7 @@ flowchart TB
 ### 🔄 Parameterised Azure DevOps CI/CD Pipeline
 YAML templates with **parameters, variables and conditional stages** for consistent, environment-specific deployments.
 
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
-![YAML](https://img.shields.io/badge/YAML_Templates-CB171E?style=flat-square&logo=yaml&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+<img src="assets/stack/row-08.svg" alt="Azure DevOps, YAML, GitHub Actions" />
 
 </td>
 <td width="50%" valign="top">
@@ -261,9 +214,7 @@ YAML templates with **parameters, variables and conditional stages** for consist
 ### 🏗️ Terraform Infrastructure Modernisation
 Reusable modules and automated provisioning that **cut deployment time from 2–3 days to a few hours**.
 
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![IaC](https://img.shields.io/badge/Reusable_Modules-16A34A?style=flat-square)
-![Automation](https://img.shields.io/badge/Automation-F59E0B?style=flat-square)
+<img src="assets/stack/row-09.svg" alt="Terraform, IaC, Automation" />
 
 </td>
 </tr>
@@ -273,9 +224,7 @@ Reusable modules and automated provisioning that **cut deployment time from 2–
 ### 🏢 Enterprise Azure Landing Zone
 **Hub-and-Spoke network** architecture with segmentation, governance and connectivity for a governed Azure environment.
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Policy](https://img.shields.io/badge/Azure_Policy-0EA5E9?style=flat-square)
+<img src="assets/stack/row-10.svg" alt="Azure, Terraform, Policy" />
 
 </td>
 <td width="50%" valign="top">
@@ -283,9 +232,7 @@ Reusable modules and automated provisioning that **cut deployment time from 2–
 ### 🛡️ Secure & Cost-Aware IaC Workflow
 Security scanning, Terraform quality checks and **Infracost estimates** in one pipeline, so risk and cost are visible before deploy.
 
-![tfsec](https://img.shields.io/badge/tfsec-7C3AED?style=flat-square)
-![Checkov](https://img.shields.io/badge/Checkov-0EA5A4?style=flat-square)
-![Infracost](https://img.shields.io/badge/Infracost-EA580C?style=flat-square)
+<img src="assets/stack/row-11.svg" alt="tfsec, Checkov, Infracost" />
 
 </td>
 </tr>
@@ -335,9 +282,9 @@ Beyond the code, I care about how work gets delivered: clear **scope, deliverabl
 
 I'm open to **DevOps, DevSecOps and Platform Engineering** roles. If you're building on Azure and want reliable, automated and secure delivery, let's talk.
 
-[![LinkedIn](https://img.shields.io/badge/Message_me_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shadab-imam-22bb10b3/)
-[![Email](https://img.shields.io/badge/Email_me-shadab300327%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shadab300327@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-shadab1904-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shadab1904)
+<a href="https://www.linkedin.com/in/shadab-imam-22bb10b3/"><img src="assets/badges/linkedin-7.svg" alt="LinkedIn" height="28" /></a>
+<a href="mailto:shadab300327@gmail.com"><img src="assets/badges/email-8.svg" alt="Email" height="28" /></a>
+<a href="https://github.com/shadab1904"><img src="assets/badges/github-9.svg" alt="GitHub" height="28" /></a>
 
 📍 **Dublin, Ireland** · Work authorisation: **Irish Stamp 4, no visa sponsorship required**
 
