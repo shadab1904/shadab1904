@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="Key numbers">
+  <defs>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F1D38"/><stop offset="1" stop-color="#0B1426"/></linearGradient>
+    <linearGradient id="n" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#7DD3FC"/></linearGradient>
+  </defs>
+  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" text-anchor="middle">
+    <g transform="translate(0 8)"><rect width="238" height="124" rx="14" fill="url(#c)" stroke="#38BDF8" stroke-opacity="0.35"/><rect x="24" width="190" height="3" rx="1.5" fill="#38BDF8"/>
+      <text x="119" y="62" font-size="44" font-weight="800" fill="url(#n)">7+</text><text x="119" y="88" font-size="14" font-weight="700" fill="#BAE6FD" letter-spacing="1.500">YEARS IN IT</text><text x="119" y="108" font-size="12" fill="#7C8DA6">infra · network · cloud</text></g>
+    <g transform="translate(254 8)"><rect width="238" height="124" rx="14" fill="url(#c)" stroke="#38BDF8" stroke-opacity="0.35"/><rect x="24" width="190" height="3" rx="1.5" fill="#38BDF8"/>
+      <text x="119" y="62" font-size="44" font-weight="800" fill="url(#n)">4+</text><text x="119" y="88" font-size="13" font-weight="700" fill="#BAE6FD" letter-spacing="1">YEARS DEVOPS/DEVSECOPS</text><text x="119" y="108" font-size="12" fill="#7C8DA6">DevOps · Azure automation</text></g>
+    <g transform="translate(508 8)"><rect width="238" height="124" rx="14" fill="url(#c)" stroke="#38BDF8" stroke-opacity="0.35"/><rect x="24" width="190" height="3" rx="1.5" fill="#38BDF8"/>
+      <text x="119" y="60" font-size="29" font-weight="800" fill="url(#n)">Days → Hours</text><text x="119" y="88" font-size="14" font-weight="700" fill="#BAE6FD" letter-spacing="1.500">DEPLOYMENT TIME</text><text x="119" y="108" font-size="12" fill="#7C8DA6">from 2–3 days via automation</text></g>
+    <g transform="translate(762 8)"><rect width="238" height="124" rx="14" fill="url(#c)" stroke="#38BDF8" stroke-opacity="0.35"/><rect x="24" width="190" height="3" rx="1.5" fill="#38BDF8"/>
+      <text x="119" y="60" font-size="29" font-weight="800" fill="url(#n)">CI/CD</text><text x="119" y="88" font-size="14" font-weight="700" fill="#BAE6FD" letter-spacing="1.500">PIPELINE AUTOMATION</text><text x="119" y="108" font-size="12" fill="#7C8DA6">Azure DevOps · GitHub Actions</text></g>
+  </g>
+</svg>
